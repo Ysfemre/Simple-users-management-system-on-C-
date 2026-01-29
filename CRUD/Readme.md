@@ -1,0 +1,1 @@
+A user management system project (at the terminal screen level) to reinforce basic C# skills.
